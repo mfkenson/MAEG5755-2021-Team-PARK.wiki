@@ -87,3 +87,25 @@ rosrun object_grabber example_object_grabber_action_client
 
 ### With camera
 [Chapter 16 PerceptionBased Manipulation](https://learning.oreilly.com/library/view/a-systematic-approach/9781498777872/xhtml/ch16.xhtml#chapter16)
+
+### 16.1 EXTRINSIC CAMERA CALIBRATION
+* Kinect + Baxter + toy block
+```
+roslaunch gazebo_ros empty_world.launch
+roslaunch baxter_variations baxter_on_pedestal_w_kinect.launch
+roslaunch baxter_variations baxter_on_pedestal_w_kinect2.launch
+roslaunch baxter_variations kinect_xform.launch
+roslaunch coordinator coord_vision_manip.launch
+cd ~/5755_ws/src/learning_ros_noetic/Part_5/baxter/baxter_playfile_nodes
+rosrun baxter_playfile_nodes baxter_playback can_grasp_pose.jsp
+```
+
+### 16.2 INTEGRATED PERCEPTION AND MANIPULATION
+```
+roslaunch gazebo_ros empty_world.launch
+roslaunch baxter_variations baxter_on_pedestal_w_kinect.launch
+roslaunch coordinator coord_vision_manip.launch
+rosrun coordinator acquire_block_client
+rosrun coordinator dropoff_block_client
+rosrun coordinator coordinator_action_client_tester
+```
