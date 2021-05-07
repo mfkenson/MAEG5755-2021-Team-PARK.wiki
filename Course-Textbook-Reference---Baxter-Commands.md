@@ -29,10 +29,38 @@ rosrun tf tf_echo torso right_hand
 [Usage of Gripper Service](https://github.com/rojas70/learning_ros_noetic/tree/main/Part_5/generic_gripper_services)
 
 ### 14.4 HEAD PAN CONTROL
-not working. no response?
 ```
 rosrun baxter_head_pan baxter_head_pan
 ```
+### 14.5 COMMANDING BAXTER JOINTS
+
+```
+rosmsg show baxter_core_msgs/JointCommand
+```
+trjactory action server
+```
+rosrun baxter_trajectory_streamer rt_arm_as
+rosrun baxter_trajectory_streamer left_arm_as
+rosrun baxter_trajectory_streamer pre_pose
+```
+
+### 14.6 USING ROS JOINT TRAJECTORY CONTROLLER
+```
+rosrun baxter_interface joint_trajectory_action_server.py --mode position
+rosmsg show control_msgs/FollowJointTrajectoryAction
+rosrun baxter_jnt_traj_ctlr_client baxter_jnt_traj_ctlr_client_pre_pose
+```
+
+### 14.7 JOINT-SPACE RECORD AND PLAYBACK NODES
+...skipped
+### 14.8 BAXTER KINEMATICS
+https://github.com/rojas70/learning_ros_noetic/tree/main/Part_5/baxter/baxter_fk_ik
+### 14.9 BAXTER CARTESIAN MOVES
+* [cartesian_planner](https://github.com/rojas70/learning_ros_noetic/tree/main/Part_5/cartesian_planner)
+* [example_baxter_cart_path_planner_main.cpp](https://github.com/rojas70/learning_ros_noetic/blob/main/Part_5/cartesian_planner/src/example_baxter_cart_path_planner_main.cpp)
+
+
+
 ***
 
 [Chapter 15 An Object-Grabber Package](https://learning.oreilly.com/library/view/a-systematic-approach/9781498777872/xhtml/ch15.xhtml#chapter15)
@@ -42,6 +70,8 @@ rosrun baxter_head_pan baxter_head_pan
 * Spawn the table and block
 ```
 roslaunch exmpl_models add_table_and_block.launch
+roslaunch baxter_launch_files baxter_object_grabber_nodes.launch
+rosrun object_grabber example_object_grabber_action_client
 ```
 
 * Reset state
