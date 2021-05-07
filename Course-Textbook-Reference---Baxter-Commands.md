@@ -70,13 +70,19 @@ https://github.com/rojas70/learning_ros_noetic/tree/main/Part_5/baxter/baxter_fk
 * Spawn the table and block
 ```
 roslaunch exmpl_models add_table_and_block.launch
-roslaunch baxter_launch_files baxter_object_grabber_nodes.launch
-rosrun object_grabber example_object_grabber_action_client
 ```
 
 * Reset state
 ```
 rosrun example_gazebo_set_state reset_block_state
+```
+* Action Server
+```
+roslaunch baxter_launch_files baxter_object_grabber_nodes.launch
+```
+* Execute the predefined grabbing approach
+```
+rosrun object_grabber example_object_grabber_action_client
 ```
 
 ### With camera
