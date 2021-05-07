@@ -8,9 +8,14 @@ Try to be familiar with baxter and object grapper. CUHK students should have fre
 
 ### 15.5 EXAMPLE OBJECT-GRABBER ACTION CLIENT
 
-Spawn the table and block
+* Spawn the table and block
 ```
 roslaunch exmpl_models add_table_and_block.launch
+```
+
+* Reset state
+```
+rosrun example_gazebo_set_state reset_block_state
 ```
 
 ### With camera
