@@ -85,7 +85,9 @@ roslaunch baxter_launch_files baxter_object_grabber_nodes.launch
 rosrun object_grabber example_object_grabber_action_client
 ```
 
-### With camera
+***
+
+### Baxter + Kinect (not working properly)
 [Chapter 16 PerceptionBased Manipulation](https://learning.oreilly.com/library/view/a-systematic-approach/9781498777872/xhtml/ch16.xhtml#chapter16)
 
 ### 16.1 EXTRINSIC CAMERA CALIBRATION
@@ -93,7 +95,7 @@ rosrun object_grabber example_object_grabber_action_client
 ```
 roslaunch gazebo_ros empty_world.launch
 roslaunch baxter_variations baxter_on_pedestal_w_kinect.launch
-roslaunch baxter_variations baxter_on_pedestal_w_kinect2.launch
+roslaunch baxter_variations baxter_on_pedesta l_w_kinect2.launch
 roslaunch baxter_variations kinect_xform.launch
 roslaunch coordinator coord_vision_manip.launch
 cd ~/5755_ws/src/learning_ros_noetic/Part_5/baxter/baxter_playfile_nodes
