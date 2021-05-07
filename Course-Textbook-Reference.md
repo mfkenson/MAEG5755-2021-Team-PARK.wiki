@@ -1,0 +1,10 @@
+## Systematic Approach to Learning Robot Programming with ROS by Wyatt Newman
+
+Try to be familiar with baxter and object grapper. CUHK students should have free access to oreilly learning resource.
+
+[Chapter 14 Arm Control with Baxter Simulator](https://learning.oreilly.com/library/view/a-systematic-approach/9781498777872/xhtml/ch14.xhtml#chapter14)
+
+[Chapter 15 An Object-Grabber Package](https://learning.oreilly.com/library/view/a-systematic-approach/9781498777872/xhtml/ch15.xhtml#chapter15)
+
+### With camera
+[Chapter 16 PerceptionBased Manipulation](https://learning.oreilly.com/library/view/a-systematic-approach/9781498777872/xhtml/ch16.xhtml#chapter16)
