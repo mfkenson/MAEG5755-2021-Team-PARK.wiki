@@ -21,3 +21,13 @@ Usage of that pip
 ```
 python3.6 -m pip install numpy
 ```
+
+
+Please follow the deep_grasp_demo README.
+https://github.com/PickNikRobotics/deep_grasp_demo/
+No need the full repo. Just take out the part of dexnet.
+```
+wget https://raw.githubusercontent.com/PickNikRobotics/deep_grasp_demo/master/dexnet_install.sh
+wget https://raw.githubusercontent.com/PickNikRobotics/deep_grasp_demo/master/dexnet_requirements.txt
+chmod +x dexnet_install.sh
+```
