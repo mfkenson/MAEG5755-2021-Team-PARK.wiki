@@ -9,6 +9,10 @@ Ubuntu 20.04, ROS Noetic.
 * Extracted the list of ros dependent packages in ros-noetic-packages.txt
 * See dependencies/install_dependencies.sh in this repo
 
+### Text Editor - Visual Studio Code
+```
+sudo snap install code --classic
+```
 
 ### Nvidia GPU (Optional)
 Test if your nvidia driver is properly installed by
