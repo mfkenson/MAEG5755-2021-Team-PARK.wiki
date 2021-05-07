@@ -1,8 +1,7 @@
 
 ### Python3.6
 
-Under Ubuntu 20.04 Python3.6 is not available by default.
-https://askubuntu.com/questions/1231543/problem-with-creating-python-3-6-virtual-environment-on-ubuntu-20-04
+Under Ubuntu 20.04 Python3.6 is not available by default. [Source](https://askubuntu.com/questions/1231543/problem-with-creating-python-3-6-virtual-environment-on-ubuntu-20-04)
 
 Install python3.6
 ```
