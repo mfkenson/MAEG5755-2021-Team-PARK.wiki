@@ -22,6 +22,12 @@ Usage of that pip
 python3.6 -m pip install numpy
 ```
 
+### Specifiying PYTHONPATH in python code
+```
+import sys
+sys.path.insert(0, '/home/developr/.local/lib/python3.6/site-packages/')
+sys.path.insert(0, '/usr/lib/python3/dist-packages')
+```
 
 ### Follow the deep_grasp_demo [README](https://github.com/PickNikRobotics/deep_grasp_demo/).
 
