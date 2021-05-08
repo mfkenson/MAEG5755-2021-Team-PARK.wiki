@@ -30,13 +30,27 @@ sys.path.insert(0, '/usr/lib/python3/dist-packages')
 
 ```
 
-### Follow the deep_grasp_demo [README](https://github.com/PickNikRobotics/deep_grasp_demo/).
-
-No need the full repo. Just take out the dexnet part.
+### Follow the ~~deep_grasp_demo~~
+~~No need the full repo. Just take out the dexnet part.~~
+Please use my updated installation script (git commit specified).
+Assuming python3.6 installed.
 ```
-wget https://raw.githubusercontent.com/PickNikRobotics/deep_grasp_demo/master/dexnet_install.sh
-wget https://raw.githubusercontent.com/PickNikRobotics/deep_grasp_demo/master/dexnet_requirements.txt
-chmod +x dexnet_install.sh
+cd $HOME/Documents
+wget https://raw.githubusercontent.com/mfkenson/MAEG5755-2021-Team-PARK/main/dependencies/install_dexnet_py36.sh
+wget https://raw.githubusercontent.com/mfkenson/MAEG5755-2021-Team-PARK/main/dependencies/dexnet_requirements.txt
+chmod +x install_dexnet_py36.sh
+```
+
+Verify the installation by simply import in python3.6 shell
+```
+from perception import BinaryImage, CameraIntrinsics, ColorImage, DepthImage, RgbdImage
+from visualization import Visualizer2D as vis
+
+from gqcnn.grasping import (RobustGraspingPolicy,
+                            CrossEntropyRobustGraspingPolicy, RgbdImageState,
+                            FullyConvolutionalGraspingPolicyParallelJaw,
+                            FullyConvolutionalGraspingPolicySuction)
+from gqcnn.utils import GripperMode
 ```
 
 ### Tensorflow 1 and CUDA, cuDNN
