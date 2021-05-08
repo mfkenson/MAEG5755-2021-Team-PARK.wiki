@@ -21,7 +21,7 @@ Usage of that pip
 python3.6 -m pip install numpy
 ```
 
-### Specifiying PYTHONPATH in python code
+### Specifiying PYTHONPATH in python code (optional,for troubleshooting)
 ```
 import sys
 sys.path.insert(0, '/home/developr/.local/lib/python3.6/site-packages/')
@@ -39,6 +39,8 @@ cd $HOME/Documents
 wget https://raw.githubusercontent.com/mfkenson/MAEG5755-2021-Team-PARK/main/dependencies/install_dexnet_py36.sh
 wget https://raw.githubusercontent.com/mfkenson/MAEG5755-2021-Team-PARK/main/dependencies/dexnet_requirements.txt
 chmod +x install_dexnet_py36.sh
+./install_dexnet_py36.sh cpu
+./dexnet_deps/gqcnn/scripts/downloads/models/download_models.sh
 ```
 
 Verify the installation by simply import in python3.6 shell
@@ -51,9 +53,9 @@ from gqcnn.grasping import (RobustGraspingPolicy,
                             FullyConvolutionalGraspingPolicyParallelJaw,
                             FullyConvolutionalGraspingPolicySuction)
 from gqcnn.utils import GripperMode
-```
+``` Warning is fine while Error isn’t
 
-### Tensorflow 1 and CUDA, cuDNN
+### Tensorflow 1 and CUDA, cuDNN (optional)
 ```
 python3.6 -m pip install tensorflow-gpu==1.15
 ```
@@ -71,7 +73,6 @@ Update your LD PATH
 ```
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/miniconda3/lib/
 ```
-
 
 Test your tensorflow gpu by
 ```
