@@ -14,6 +14,19 @@ Ubuntu 20.04, ROS Noetic.
 sudo snap install code --classic
 ```
 
+### catkin_make only specifc package
+
+for package name "park_dexnet_bridge"
+```
+catkin_make --only-pkg-with-deps park_dexnet_bridge
+```
+
+fallback to make all
+```
+catkin_make -DCATKIN_WHITELIST_PACKAGES=""
+
+```
+
 ### Nvidia GPU (Optional)
 Test if your nvidia driver is properly installed by
 
