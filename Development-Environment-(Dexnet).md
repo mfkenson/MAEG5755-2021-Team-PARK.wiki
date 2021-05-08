@@ -53,7 +53,8 @@ from gqcnn.grasping import (RobustGraspingPolicy,
                             FullyConvolutionalGraspingPolicyParallelJaw,
                             FullyConvolutionalGraspingPolicySuction)
 from gqcnn.utils import GripperMode
-``` Warning is fine while Error isn’t
+```
+Warning is fine while Error isn’t
 
 ### Tensorflow 1 and CUDA, cuDNN (optional)
 ```
