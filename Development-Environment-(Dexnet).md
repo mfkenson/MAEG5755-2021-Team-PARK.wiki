@@ -1,4 +1,4 @@
-[![deep_grasp_demo](http://img.youtube.com/vi/-0mMtBCtRg0/0.jpg)](http://www.youtube.com/watch?v=0mMtBCtRg0 "deep_grasp_demo Example")
+[![deep_grasp_demo](http://img.youtube.com/vi/-0mMtBCtRg0/0.jpg)](http://www.youtube.com/watch?v=-0mMtBCtRg0 "deep_grasp_demo Example")
 
 
 ### Python3.6
