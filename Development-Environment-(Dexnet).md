@@ -1,4 +1,17 @@
+### Quick Start deep_grasp_demo
+
 [![deep_grasp_demo](http://img.youtube.com/vi/-0mMtBCtRg0/0.jpg)](http://www.youtube.com/watch?v=-0mMtBCtRg0 "deep_grasp_demo Example")
+gazebo
+```
+roslaunch deep_grasp_task gazebo_pick_place.launch
+```
+execute task
+```
+roslaunch moveit_task_constructor_dexnet dexnet_demo.launch load_images:=false
+```
+
+
+***
 
 
 ### Python3.6
