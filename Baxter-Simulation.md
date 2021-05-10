@@ -19,6 +19,12 @@ Terminal 3
 baxter_home && sw && rviz -d src/team-park/park_simulation/park_gazebo/park.rviz
 ```
 
+prepose...?
+```
+roslaunch baxter_launch_files baxter_object_grabber_nodes.launch
+```
+
+
 
 ### moveit
 ```
