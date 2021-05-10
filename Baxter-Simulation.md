@@ -21,14 +21,15 @@ baxter_home && sw && rviz -d src/team-park/park_simulation/park_gazebo/park.rviz
 
 prepose...?
 ```
+rosrun baxter_tools enable_robot.py -e
 roslaunch baxter_launch_files baxter_object_grabber_nodes.launch
 ```
 prepare the table and toy blocks
 ```
-roslaunch exmpl_models add_table.launch
-roslaunch park_gazebo add_toy_blocks.launch
+roslaunch exmpl_models add_table_and_block.launch
+roslaunch exmpl_models add_table.launch #optional
+roslaunch park_gazebo add_toy_blocks.launch  #optional
 ```
-
 
 
 ### moveit
