@@ -23,6 +23,11 @@ prepose...?
 ```
 roslaunch baxter_launch_files baxter_object_grabber_nodes.launch
 ```
+prepare the table and toy blocks
+```
+roslaunch exmpl_models add_table.launch
+roslaunch park_gazebo add_toy_blocks.launch
+```
 
 
 
