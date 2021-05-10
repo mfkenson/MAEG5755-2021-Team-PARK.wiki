@@ -19,6 +19,12 @@ Terminal 3
 baxter_home && sw && rviz -d src/team-park/park_simulation/park_gazebo/park.rviz
 ```
 
+
+### moveit
+```
+roslaunch baxter_moveit_tutorial moveit_init.launch
+```
+
 ### Camera topic
 ```
 /d435/color/image_raw
