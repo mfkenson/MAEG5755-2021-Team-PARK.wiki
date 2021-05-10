@@ -5,6 +5,20 @@ Note that orignal world path:
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/Z1mV0vKIK90/0.jpg)](http://www.youtube.com/watch?v=Z1mV0vKIK90 "Minimal Pick and Place Example")
 
+### PARK Gazebo
+Terminal 1
+```
+sw && roslaunch gazebo_ros empty_world.launch
+```
+Terminal 2
+```
+sw && roslaunch park_gazebo baxter_on_pedestal_w_realsense.launch
+```
+Terminal 3
+```
+baxter_home && sw && rviz -d src/team-park/park_simulation/park_gazebo/park.rviz
+```
+
 ### Camera topic
 ```
 /d435/color/image_raw
