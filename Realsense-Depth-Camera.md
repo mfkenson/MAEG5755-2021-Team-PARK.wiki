@@ -37,3 +37,24 @@ topics
 /d435/stereo_module/parameter_descriptions
 /d435/stereo_module/parameter_updates
 ```
+
+
+
+### Camera topic
+```
+/d435/color/image_raw
+/d435/depth/color/points
+```
+### saving an image from the depth topic
+```
+mkdir -p ~/Desktop/depth_images
+cd ~/Desktop/depth_images
+rosrun image_view image_saver image:=/d435/depth/color/points _encoding:=16UC1 _filename_format:="image%04i.png"
+```
+
+### saving an image from the rgb topic
+```
+mkdir -p ~/Desktop/rgb_images
+cd ~/Desktop/rgb_images
+rosrun image_view image_saver image:=/d435/color/image_raw _encoding:=16UC1 _filename_format:="image%04i.png"
+```
