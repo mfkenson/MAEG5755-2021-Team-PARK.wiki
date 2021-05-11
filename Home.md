@@ -23,3 +23,6 @@ rm -rf $HOME/5755_ws/devel
 rm -rf $HOME/5755_ws/build
 catkin_make -j1
 ```
+
+### 3. Always get timeout error when connecting to the real baxter in the lab. How to solve?
+ubuntu hostname resolving issue. See my [wiki section](https://github.com/mfkenson/MAEG5755-2021-Team-PARK/wiki/Baxter-Simulation-and-Real-Robot#timeout-issue)
