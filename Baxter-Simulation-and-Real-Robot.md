@@ -1,3 +1,25 @@
+# I Dealing with Real robot in the lab
+
+There was a timeout problem previously and deleting the wait_for code block in rospy package is obviously not a perfect solution. (Still take 30-90 sec to establish a connection)
+
+Here is a better way:
+
+sudo nano /etc/hosts
+Add one entry
+`192.168.11.103 015508P0007.local`
+
+No need reboot or restart anything. Effective immediately.
+
+Where 015508P0007.local is the hostname of the Baxter and 192.168.11.103 is the IP address of Baxter.
+
+
+(ping 015508P0007 gives the IP address)
+
+***
+
+
+# Gazebo Simulation
+
 Note that orignal world path:
 
 `learning_ros_external_pkgs_noetic/baxter_simulator/baxter_gazebo/worlds/baxter.world`
