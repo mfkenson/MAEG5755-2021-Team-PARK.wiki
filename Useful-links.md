@@ -9,3 +9,4 @@
 * https://industrial-training-master.readthedocs.io/en/melodic/_source/session5/OpenCV-in-Python.html
 * https://github.com/moribots/final-project-checkers
 * https://nu-msr.github.io/me495_site/lecture13_rethink.html#baxter
+* https://github.com/urastogi885/baxter-motion-planner
