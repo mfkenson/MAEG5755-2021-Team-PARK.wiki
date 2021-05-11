@@ -4,3 +4,5 @@
 * https://github.com/IntelRealSense/realsense-ros
 * https://github.com/mfkenson/ros_intel_realsense_t265_d435
 * https://docs.google.com/spreadsheets/d/1a8SUWzl-h-urLDxZPJP9ewcpf9nRLJQdPq5RAnbESlc/edit#gid=0
+* https://picknik.ai/docs/moveit_workshop_macau_2019/MTC.pdf
+* https://github.com/IntelRealSense/realsense-ros/issues/714
