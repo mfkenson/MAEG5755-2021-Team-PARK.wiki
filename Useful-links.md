@@ -6,3 +6,6 @@
 * https://docs.google.com/spreadsheets/d/1a8SUWzl-h-urLDxZPJP9ewcpf9nRLJQdPq5RAnbESlc/edit#gid=0
 * https://picknik.ai/docs/moveit_workshop_macau_2019/MTC.pdf
 * https://github.com/IntelRealSense/realsense-ros/issues/714
+* https://industrial-training-master.readthedocs.io/en/melodic/_source/session5/OpenCV-in-Python.html
+* https://github.com/moribots/final-project-checkers
+* https://nu-msr.github.io/me495_site/lecture13_rethink.html#baxter
