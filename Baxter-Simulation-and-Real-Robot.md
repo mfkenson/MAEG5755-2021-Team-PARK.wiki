@@ -9,8 +9,13 @@ There was a timeout problem previously and deleting the wait_for code block in r
 Here is a better way:
 
 `sudo nano /etc/hosts`
+
 Add one entry
+
 `192.168.11.103 015508P0007.local`
+
+Ctrl + o to save
+Ctrl + x to exit
 
 No need reboot or restart anything. Effective immediately.
 
