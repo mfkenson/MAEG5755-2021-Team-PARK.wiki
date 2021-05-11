@@ -58,3 +58,32 @@ mkdir -p ~/Desktop/rgb_images
 cd ~/Desktop/rgb_images
 rosrun image_view image_saver image:=/d435/color/image_raw _encoding:=16UC1 _filename_format:="image%04i.png"
 ```
+
+
+
+***
+### Camera_info (D435, depth, gazebo)
+topic: /d435/depth/camera_info
+```
+header: 
+  seq: 97131
+  stamp: 
+    secs: 3250
+    nsecs: 574000000
+  frame_id: "d435_depth_optical_frame"
+height: 480
+width: 640
+distortion_model: "plumb_bob"
+D: []
+K: [347.99755859375, 0.0, 320.0, 0.0, 347.99755859375, 240.0, 0.0, 0.0, 1.0]
+R: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+P: [347.99755859375, 0.0, 320.0, 0.0, 0.0, 347.99755859375, 240.0, 0.0, 0.0, 0.0, 1.0, 0.0]
+binning_x: 0
+binning_y: 0
+roi: 
+  x_offset: 0
+  y_offset: 0
+  height: 0
+  width: 0
+  do_rectify: False
+```
