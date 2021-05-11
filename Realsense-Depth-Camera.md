@@ -1,5 +1,4 @@
-### Real one
-topics
+### Real D435 topics
 ```
 /d435/color/camera_info
 /d435/color/image_raw
@@ -38,6 +37,56 @@ topics
 /d435/stereo_module/parameter_updates
 ```
 
+***
+### Gazebo Simulated D435 topics
+```
+/d435/color/camera_info
+/d435/color/image_raw
+/d435/color/image_raw/compressed
+/d435/color/image_raw/compressed/parameter_descriptions
+/d435/color/image_raw/compressed/parameter_updates
+/d435/color/image_raw/compressedDepth
+/d435/color/image_raw/compressedDepth/parameter_descriptions
+/d435/color/image_raw/compressedDepth/parameter_updates
+/d435/color/image_raw/theora
+/d435/color/image_raw/theora/parameter_descriptions
+/d435/color/image_raw/theora/parameter_updates
+/d435/depth/camera_info
+/d435/depth/color/points
+/d435/depth/image_raw
+/d435/depth/image_raw/compressed
+/d435/depth/image_raw/compressed/parameter_descriptions
+/d435/depth/image_raw/compressed/parameter_updates
+/d435/depth/image_raw/compressedDepth
+/d435/depth/image_raw/compressedDepth/parameter_descriptions
+/d435/depth/image_raw/compressedDepth/parameter_updates
+/d435/depth/image_raw/theora
+/d435/depth/image_raw/theora/parameter_descriptions
+/d435/depth/image_raw/theora/parameter_updates
+/d435/infra1/camera_info
+/d435/infra1/image_raw
+/d435/infra1/image_raw/compressed
+/d435/infra1/image_raw/compressed/parameter_descriptions
+/d435/infra1/image_raw/compressed/parameter_updates
+/d435/infra1/image_raw/compressedDepth
+/d435/infra1/image_raw/compressedDepth/parameter_descriptions
+/d435/infra1/image_raw/compressedDepth/parameter_updates
+/d435/infra1/image_raw/theora
+/d435/infra1/image_raw/theora/parameter_descriptions
+/d435/infra1/image_raw/theora/parameter_updates
+/d435/infra2/camera_info
+/d435/infra2/image_raw
+/d435/infra2/image_raw/compressed
+/d435/infra2/image_raw/compressed/parameter_descriptions
+/d435/infra2/image_raw/compressed/parameter_updates
+/d435/infra2/image_raw/compressedDepth
+/d435/infra2/image_raw/compressedDepth/parameter_descriptions
+/d435/infra2/image_raw/compressedDepth/parameter_updates
+/d435/infra2/image_raw/theora
+/d435/infra2/image_raw/theora/parameter_descriptions
+/d435/infra2/image_raw/theora/parameter_updates
+```
+
 
 
 ### Camera topic
@@ -45,14 +94,16 @@ topics
 /d435/color/image_raw
 /d435/depth/color/points
 ```
-### saving an image from the depth topic
+### Depth image topic to PNG image
+avoid if possible, otherwise notice that encoding.
 ```
 mkdir -p ~/Desktop/depth_images
 cd ~/Desktop/depth_images
 rosrun image_view image_saver image:=/d435/depth/color/points _encoding:=16UC1 _filename_format:="image%04i.png"
 ```
 
-### saving an image from the rgb topic
+### RGB image topic to PNG image
+avoid if possible, otherwise notice that encoding.
 ```
 mkdir -p ~/Desktop/rgb_images
 cd ~/Desktop/rgb_images
