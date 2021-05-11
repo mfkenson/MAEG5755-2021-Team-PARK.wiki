@@ -19,7 +19,7 @@ Ctrl + x to exit
 
 No need reboot or restart anything. Effective immediately.
 
-Where 015508P0007.local is the hostname of the Baxter and 192.168.11.103 is the IP address of Baxter.
+Where 011508P0007.local is the hostname of the Baxter and 192.168.11.103 is the IP address of Baxter.
 
 
 (ping 015508P0007 gives the IP address)
