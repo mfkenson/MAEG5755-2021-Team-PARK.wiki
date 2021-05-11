@@ -4,7 +4,7 @@ First we have to edit the well known baxter.sh. Update your hostname of Baxter a
 
 ### timeout issue
 
-There was a timeout problem previously and deleting the wait_for code block in rospy package is obviously not a perfect solution. (Still take 30-90 sec to establish a connection)
+There was a timeout problem previously and deleting the wait_for code block in baxter_interface package is obviously not an appropriate workaround. (Still take 30-90 sec to establish a connection)
 
 Here is a better way:
 
@@ -22,7 +22,7 @@ No need reboot or restart anything. Effective immediately.
 Where 011508P0007.local is the hostname of the Baxter and 192.168.11.103 is the IP address of Baxter.
 
 
-(ping 015508P0007 gives the IP address)
+(ping 011508P0007 gives the IP address)
 
 ***
 
