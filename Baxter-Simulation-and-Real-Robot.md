@@ -12,7 +12,7 @@ Here is a better way:
 
 Add one entry
 
-`192.168.11.103 015508P0007.local`
+`192.168.11.103 011508P0007.local`
 
 Ctrl + o to save
 Ctrl + x to exit
