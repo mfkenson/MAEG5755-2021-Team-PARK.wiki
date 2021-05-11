@@ -1,4 +1,8 @@
-# I Dealing with Real robot in the lab
+# Real robot in the lab
+
+First we have to edit the well known baxter.sh. Update your hostname of Baxter and your IP address.
+
+### timeout issue
 
 There was a timeout problem previously and deleting the wait_for code block in rospy package is obviously not a perfect solution. (Still take 30-90 sec to establish a connection)
 
