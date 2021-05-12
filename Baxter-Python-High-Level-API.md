@@ -75,3 +75,13 @@ listener.waitForTransform(world_frame, camera_frame, rospy.Time.now(), rospy.Dur
 ...somewhere get the pose relative to camera frame...e.g. dexnet......
 pose_world_frame = listener.transformPose('world', pose_camera_frame)
 ```
+
+### euler <-> quaternion
+```
+from tf.transformations import euler_from_quaternion, quaternion_from_euler
+...
+orientation_list = [orientation_q.x, orientation_q.y, orientation_q.z, orientation_q.w]
+(roll, pitch, yaw) = euler_from_quaternion (orientation_list)
+...
+quat = quaternion_from_euler (roll, pitch, yaw)
+```
