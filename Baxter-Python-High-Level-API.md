@@ -47,6 +47,25 @@ print('left_current_pose', left_current_pose)
 print('right_current_pose', right_current_pose)
 ```
 
+Plan cartesian path
+```
+scale = 1.0
+move_group = moveit_commander.MoveGroupCommander("both_arms")
+waypoints = []
+wpose = move_group.get_current_pose(end_effector_link='left_gripper').pose
+wpose.position.z -= scale * 0.1  # First move up (z)
+wpose.position.y += scale * 0.2  # and sideways (y)
+waypoints.append(copy.deepcopy(wpose))
+wpose.position.x += scale * 0.1  # Second move forward/backwards in (x)
+waypoints.append(copy.deepcopy(wpose))
+wpose.position.y -= scale * 0.1  # Third move sideways (y)
+waypoints.append(copy.deepcopy(wpose))
+(plan, fraction) = move_group.compute_cartesian_path(
+                                      waypoints,   # waypoints to follow
+                                      0.01,        # eef_step
+                                      0.0)         # jump_threshold
+```
+
 ### transformPose
 ```
 world_frame = '/world'
