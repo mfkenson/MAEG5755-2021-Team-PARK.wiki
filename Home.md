@@ -26,3 +26,8 @@ catkin_make -j1
 
 ### 3. Always get timeout error when connecting to the real baxter in the lab. How to solve?
 ubuntu hostname resolving issue. See my [wiki section](https://github.com/mfkenson/MAEG5755-2021-Team-PARK/wiki/Baxter-Simulation-and-Real-Robot#timeout-issue)
+
+### 4. My workspace is full of packages and I don't want a full scan and compile. Can I speed up?
+Two options.
+1. Keep your code written in python
+2. `catkin_make --only-pkg-with-deps ar_track_alvar` only compile specified package. Here the example is "ar_track_alvar"
