@@ -10,3 +10,4 @@
 * https://github.com/moribots/final-project-checkers
 * https://nu-msr.github.io/me495_site/lecture13_rethink.html#baxter
 * https://github.com/urastogi885/baxter-motion-planner
+* https://github.com/marco-teixeira/track_position_ar-tag
