@@ -30,4 +30,4 @@ ubuntu hostname resolving issue. See my [wiki section](https://github.com/mfkens
 ### 4. My workspace is full of packages and I don't want a full scan and compile. Can I speed up?
 Two options.
 1. Keep your code written in python
-2. `catkin_make --only-pkg-with-deps ar_track_alvar` only compile specified package. Here the example is "ar_track_alvar"
+2. `catkin_make --only-pkg-with-deps ar_track_alvar` only compile specified package. Here the example is "ar_track_alvar". Later you need this command `catkin_make -DCATKIN_WHITELIST_PACKAGES=""` to go back full scan and compile.
