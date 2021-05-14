@@ -16,7 +16,7 @@ Few possible reasons.
 
 Remove the gazebo_ros_pkgs in learning_ros_external_pkgs_noetic.
 Recently the ros-noetic-gazebo-ros-pkgs apt deb package is up-to-date and that one from learning_ros_external_pkgs_noetic is outdated.
-You should rebuilt your workspace for safe. Take a break and it take a while. 
+You should rebuild your workspace for safe. Take a break and it should take more than a while. 
 ```
 rm -rf $HOME/5755_ws/src/learning_ros_external_pkgs_noetic/gazebo_ros_pkgs
 rm -rf $HOME/5755_ws/devel
