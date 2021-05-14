@@ -97,6 +97,9 @@ developr@gx550:~/5755_ws$ rosrun park_demo export_image.py
 [INFO] [1620962505.505859, 588.558000]: passthrough saved file:
 [INFO] [1620962505.506674, 588.559000]: _d435_depth_image_raw.npy
 ```
+### Camera intrinics
+file `park_dexnet/config/camera_d435_gazebo.intr`
+
 
 ### Obtain the grasp pose from depth image using dexnet
 
@@ -148,5 +151,5 @@ GQCNNTF    INFO     Closing TF Session...
 Best candidate
 position [-0.084012  0.238034  0.696093]
 quaternion [ 0.70458   0.059726 -0.70458   0.059726]
-q value [ 0.70458   0.059726 -0.70458   0.059726]
+q value 0.9078407287597656
 ```
