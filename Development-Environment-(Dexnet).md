@@ -1,17 +1,3 @@
-### Quick Start deep_grasp_demo
-
-[![deep_grasp_demo](http://img.youtube.com/vi/-0mMtBCtRg0/0.jpg)](http://www.youtube.com/watch?v=-0mMtBCtRg0 "deep_grasp_demo Example")
-
-launch gazebo , moveit planning node and rviz
-```
-roslaunch deep_grasp_task gazebo_pick_place.launch
-```
-execute task
-```
-roslaunch moveit_task_constructor_dexnet dexnet_demo.launch load_images:=false
-```
-
-
 ***
 
 ## Installation
@@ -38,16 +24,6 @@ Usage of that pip
 python3.6 -m pip install numpy
 ```
 
-### Specifiying PYTHONPATH in python code (optional,for troubleshooting)
-```
-import sys
-sys.path.insert(0, '/home/developr/.local/lib/python3.6/site-packages/')
-sys.path.insert(0, '/usr/local/lib/python3.6/dist-packages/')
-sys.path.insert(0, '/usr/lib/python3/dist-packages')
-```
-
-### Follow the ~~deep_grasp_demo~~
-~~No need the full repo. Just take out the dexnet part.~~
 Please use my updated installation script (git commit specified).
 Assuming python3.6 installed.
 ```
@@ -101,4 +77,76 @@ with tf.device('/gpu:0'):
 
 with tf.Session() as sess:
     print (sess.run(c))
+```
+
+
+***
+### Export the depth image from topic as numpy serialized format
+
+commands
+```
+cd $HOME/5755_ws
+rosrun park_demo export_image.py
+```
+
+output
+```
+developr@gx550:~/5755_ws$ rosrun park_demo export_image.py 
+[INFO] [1620962505.467703, 0.000000]: wait for topic:
+[INFO] [1620962505.468802, 0.000000]: /d435/depth/image_raw
+[INFO] [1620962505.505859, 588.558000]: passthrough saved file:
+[INFO] [1620962505.506674, 588.559000]: _d435_depth_image_raw.npy
+```
+
+### Obtain the grasp pose from depth image using dexnet
+
+commands
+```
+cd $HOME/5755_ws
+python3.6 src/team-park/park_demo/park_demo/scripts/obtain_grasp_pose_dexnet.py
+```
+
+output
+```
+..............
+..............
+..............
+CrossEntropyRobustGraspingPolicy INFO     Sampling seed set
+CrossEntropyRobustGraspingPolicy INFO     Sampled 129 grasps
+CrossEntropyRobustGraspingPolicy INFO     Computing the seed set took 1.299 sec
+CrossEntropyRobustGraspingPolicy INFO     CEM iter 0
+GQCnnQualityFunction INFO     Image transformation took 0.154 sec
+GQCnnQualityFunction INFO     Inference took 0.287 sec
+CrossEntropyRobustGraspingPolicy INFO     Prediction took 0.442 sec
+CrossEntropyRobustGraspingPolicy INFO     Elite set computation took 0.007 sec
+CrossEntropyRobustGraspingPolicy INFO     GMM fitting with 14 components took 0.011 sec
+CrossEntropyRobustGraspingPolicy INFO     GMM sampling took 0.002 sec
+CrossEntropyRobustGraspingPolicy INFO     Resample loop took 0.006 sec
+CrossEntropyRobustGraspingPolicy INFO     Resampling took 0.024 sec
+CrossEntropyRobustGraspingPolicy INFO     CEM iter 1
+GQCnnQualityFunction INFO     Image transformation took 0.092 sec
+GQCnnQualityFunction INFO     Inference took 0.080 sec
+CrossEntropyRobustGraspingPolicy INFO     Prediction took 0.172 sec
+CrossEntropyRobustGraspingPolicy INFO     Elite set computation took 0.004 sec
+CrossEntropyRobustGraspingPolicy INFO     GMM fitting with 7 components took 0.006 sec
+CrossEntropyRobustGraspingPolicy INFO     GMM sampling took 0.001 sec
+CrossEntropyRobustGraspingPolicy INFO     Resample loop took 0.005 sec
+CrossEntropyRobustGraspingPolicy INFO     Resampling took 0.016 sec
+CrossEntropyRobustGraspingPolicy INFO     CEM iter 2
+GQCnnQualityFunction INFO     Image transformation took 0.097 sec
+GQCnnQualityFunction INFO     Inference took 0.085 sec
+CrossEntropyRobustGraspingPolicy INFO     Prediction took 0.182 sec
+CrossEntropyRobustGraspingPolicy INFO     Elite set computation took 0.004 sec
+CrossEntropyRobustGraspingPolicy INFO     GMM fitting with 7 components took 0.010 sec
+CrossEntropyRobustGraspingPolicy INFO     GMM sampling took 0.001 sec
+CrossEntropyRobustGraspingPolicy INFO     Resample loop took 0.007 sec
+CrossEntropyRobustGraspingPolicy INFO     Resampling took 0.021 sec
+GQCnnQualityFunction INFO     Image transformation took 0.099 sec
+GQCnnQualityFunction INFO     Inference took 0.080 sec
+CrossEntropyRobustGraspingPolicy INFO     Final prediction took 0.179 sec
+GQCNNTF    INFO     Closing TF Session...
+Best candidate
+position [-0.084012  0.238034  0.696093]
+quaternion [ 0.70458   0.059726 -0.70458   0.059726]
+q value [ 0.70458   0.059726 -0.70458   0.059726]
 ```
