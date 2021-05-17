@@ -31,3 +31,9 @@ ubuntu hostname resolving issue. See my [wiki section](https://github.com/mfkens
 Two options.
 1. Keep your code written in python
 2. `catkin_make --only-pkg-with-deps ar_track_alvar` only compile specified package. Here the example is "ar_track_alvar". Later you need this command `catkin_make -DCATKIN_WHITELIST_PACKAGES=""` to go back full scan and compile.
+
+### 5. Baxter Joints Limit
+
+<img width="448" alt="baxter_joints" src="https://user-images.githubusercontent.com/1910865/118433311-4d0baa00-b70d-11eb-85cf-f8c1d09b1a79.png">
+<img width="626" alt="baxter_joints_limit" src="https://user-images.githubusercontent.com/1910865/118433323-53018b00-b70d-11eb-962b-78a916ca9a7f.png">
+
