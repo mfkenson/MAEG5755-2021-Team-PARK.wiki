@@ -37,3 +37,9 @@ Two options.
 <img width="448" alt="baxter_joints" src="https://user-images.githubusercontent.com/1910865/118433311-4d0baa00-b70d-11eb-85cf-f8c1d09b1a79.png">
 <img width="626" alt="baxter_joints_limit" src="https://user-images.githubusercontent.com/1910865/118433323-53018b00-b70d-11eb-962b-78a916ca9a7f.png">
 
+### 6. Joint names under moveit
+```
+['head_pan']
+['left_s0', 'left_s1', 'left_e0', 'left_e1', 'left_w0', 'left_w1', 'left_w2', 'l_gripper_l_finger_joint', 'l_gripper_r_finger_joint']
+['right_s0', 'right_s1', 'right_e0', 'right_e1', 'right_w0', 'right_w1', 'right_w2', 'r_gripper_l_finger_joint', 'r_gripper_r_finger_joint']
+```
