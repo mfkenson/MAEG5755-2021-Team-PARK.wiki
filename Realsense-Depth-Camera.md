@@ -138,3 +138,10 @@ roi:
   width: 0
   do_rectify: False
 ```
+
+
+### Depth Image Visualization
+![RGB](/screenshots/visualize_color.png?raw=true "RGB")
+![339mm](/screenshots/visualize_depth.png?raw=true "Depth object 339mm")
+![446mm](/screenshots/visualize_depth_table.png?raw=true "Depth table 446mm")
+
