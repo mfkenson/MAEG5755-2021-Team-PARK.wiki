@@ -12,3 +12,9 @@ First we have to launch the baxter as we did before. Then in rviz add the hand_e
 ......
 ......
 ......
+
+
+Install them otherwise rviz would keep complaining solver failed to return....[Ref](https://github.com/ros-planning/moveit_calibration/pull/21#issuecomment-843245022)
+```
+sudo apt install ros-noetic-handeye ros-noetic-baldor
+```
