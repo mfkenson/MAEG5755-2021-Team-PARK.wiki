@@ -12,3 +12,4 @@
 * https://github.com/urastogi885/baxter-motion-planner
 * https://github.com/marco-teixeira/track_position_ar-tag
 * https://www.ohio.edu/mechanical-faculty/williams/html/PDF/BaxterKinematics.pdf
+* https://github.com/ros-planning/moveit_calibration/pull/21
