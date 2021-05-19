@@ -13,3 +13,5 @@
 * https://github.com/marco-teixeira/track_position_ar-tag
 * https://www.ohio.edu/mechanical-faculty/williams/html/PDF/BaxterKinematics.pdf
 * https://github.com/ros-planning/moveit_calibration/pull/21
+* https://rll.berkeley.edu/amazon_picking_challenge/
+* https://github.com/jupidity/pr2-perception-pick-and-place/tree/master/pr2_robot/models
