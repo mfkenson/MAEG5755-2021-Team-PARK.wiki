@@ -141,7 +141,7 @@ roi:
 
 
 ### Depth Image Visualization
-![RGB](/screenshots/visualize_color.png?raw=true "RGB")
-![339mm](/screenshots/visualize_depth.png?raw=true "Depth object 339mm")
-![446mm](/screenshots/visualize_depth_table.png?raw=true "Depth table 446mm")
+![RGB](https://raw.githubusercontent.com/mfkenson/MAEG5755-2021-Team-PARK/main/screenshots/visualize_color.png?raw=true "RGB")
+![339mm](https://raw.githubusercontent.com/mfkenson/MAEG5755-2021-Team-PARK/main/screenshots/visualize_depth.png?raw=true "Depth object 339mm")
+![446mm](https://raw.githubusercontent.com/mfkenson/MAEG5755-2021-Team-PARK/main/screenshots/visualize_depth_table.png?raw=true "Depth table 446mm")
 
