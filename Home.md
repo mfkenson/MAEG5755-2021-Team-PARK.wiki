@@ -63,3 +63,6 @@ Traceback (most recent call last):
     m = r.search(vstr)
 TypeError: cannot use a string pattern on a bytes-like object
 ```
+
+### 8. moveit_calibration (HandEyeCalibration plugin) from rviz failed to solve after taking 5 samples. Why?
+"handeye" and "baldor" ROS packages are needed as run-time dependencies but there are no clear error messages nor compilation warning. Those packages are now included in our repo. Checking out them and perform catkin_make could solve this.
