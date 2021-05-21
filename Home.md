@@ -43,3 +43,23 @@ Two options.
 ['left_s0', 'left_s1', 'left_e0', 'left_e1', 'left_w0', 'left_w1', 'left_w2', 'l_gripper_l_finger_joint', 'l_gripper_r_finger_joint']
 ['right_s0', 'right_s1', 'right_e0', 'right_e1', 'right_w0', 'right_w1', 'right_w2', 'r_gripper_l_finger_joint', 'r_gripper_r_finger_joint']
 ```
+
+### 7. Failed to rosrun tf view_frames..what happened?
+
+The view_frames node was implemented in Python and was targeted on Python2.
+A patch for python3 is [here](https://github.com/mfkenson/geometry/blob/d64c0e906c816a70c7720beee70d9124dfd5650a/tf/scripts/view_frames#L88)
+
+Error message
+```
+rosrun tf view_frames
+
+Listening to /tf for 5.0 seconds
+Done Listening
+b'dot - graphviz version 2.43.0 (0)\n'
+Traceback (most recent call last):
+  File "/opt/ros/noetic/lib/tf/view_frames", line 119, in <module>
+    generate(dot_graph)
+  File "/opt/ros/noetic/lib/tf/view_frames", line 89, in generate
+    m = r.search(vstr)
+TypeError: cannot use a string pattern on a bytes-like object
+```
