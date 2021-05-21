@@ -11,6 +11,7 @@
 Few possible reasons.
 * There is missing apt dependent package. Try to "google" what is missing and install it.
 * Racing conditions due to multithreading cmake. Try to rebuild the workspace by deleting the devel and build folder. Use `catkin_make -j1`.
+* Make sure you install all recommended apt packages. [A list of ros package names](https://github.com/mfkenson/MAEG5755-2021-Team-PARK/blob/main/dependencies/ros-noetic-packages-name-only.txt) was extracted from my working computer.
 
 ### 2. All cameras does not work in simulation. How to solve?
 
