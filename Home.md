@@ -5,6 +5,11 @@
 ## Overview
 ## Structure
 ## Video
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/lQT5TIfDdQk/0.jpg)](http://www.youtube.com/watch?v=lQT5TIfDdQk "Baxter + Dexnet Pick and Place Simulation")
+
+https://www.youtube.com/watch?v=lQT5TIfDdQk
+
 ## FAQ
 
 ### 1. My catkin_make complaints missing header files. What happened?
