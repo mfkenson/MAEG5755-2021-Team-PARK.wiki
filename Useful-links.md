@@ -16,6 +16,7 @@
 * https://rll.berkeley.edu/amazon_picking_challenge/
 * https://github.com/jupidity/pr2-perception-pick-and-place/tree/master/pr2_robot/models
 * https://askubuntu.com/questions/648244/how-do-i-create-an-animated-gif-from-still-images-preferably-with-the-command-l
+* https://github.com/IntelRealSense/librealsense/issues/7664
 
 ### appendix/pastebin/quick note
 make gif from jpg/png
