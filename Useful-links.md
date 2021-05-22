@@ -15,3 +15,11 @@
 * https://github.com/ros-planning/moveit_calibration/pull/21
 * https://rll.berkeley.edu/amazon_picking_challenge/
 * https://github.com/jupidity/pr2-perception-pick-and-place/tree/master/pr2_robot/models
+* https://askubuntu.com/questions/648244/how-do-i-create-an-animated-gif-from-still-images-preferably-with-the-command-l
+
+### appendix/pastebin/quick note
+make gif from jpg/png
+```
+sudo apt-get install imagemagick
+convert -delay 100 -loop 0 *.jpg output.gif
+```
