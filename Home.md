@@ -67,3 +67,9 @@ TypeError: cannot use a string pattern on a bytes-like object
 
 ### 8. moveit_calibration (HandEyeCalibration plugin) from rviz failed to solve after taking 5 samples. Why?
 "handeye" and "baldor" ROS packages are needed as run-time dependencies but there are no clear error messages nor compilation warning. Those packages are now included in our repo. Checking out them and perform catkin_make could solve this.
+
+### 9. Warning: TF_OLD_DATA ignoring data from the past. What happened?
+The clock of the computer inside real baxter robot is not synced. Generally the robot would perform time sync through the internet using NTP. However if the robot is not connected to the internet you may want to setup your own NTP service in your workstation and let baxter connects to it.
+* https://sceweb.sce.uhcl.edu/harman/CENG5931Baxter2015/Guides/BAXTER_Introduction_2_08_2016.pdf
+* https://sdk.rethinkrobotics.com/wiki/Field_Service_Menu_(FSM)#Date.2C_Time.2C_Timezone.2C_NTP_Servers
+* https://linuxconfig.org/ubuntu-20-04-ntp-server
