@@ -11,10 +11,42 @@ All packages follow ROS conventions.
 A collection of packages to run the baxter with realsense depth camera using moveit interface and adopt dexnet4.0 as grasp pose detector.
 ## Structure
 ![system-flow](https://user-images.githubusercontent.com/1910865/119364185-3a7f0b00-bce1-11eb-9505-e1f3b68f039e.png)
+### Camera Node 
+* This node is a bridge between the RGBD camera and ROS. It publish relevant camera info including camera intrinsic, RGB image, depth image and point cloud  data. They are then visualized in Rviz and being used by other nodes in the system. 
+* The camera intrinsic (factory calibrated) of the realsense RGBD camera are loaded from the device without the need of manual calibration. 
+* The hand eye calibration result is published in the same launch file, stating the spatial relationship between the camera optical frame and the robot base frame.
 
-## Video
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/lQT5TIfDdQk/0.jpg)](http://www.youtube.com/watch?v=lQT5TIfDdQk "Baxter + Dexnet Pick and Place Simulation")
-https://www.youtube.com/watch?v=lQT5TIfDdQk
+### Pre Grasp Node 
+
+* This node is a bridge between Dexnet4.0 GQCNN and ROS. It waits for a depth image, and the camera intrinsic from ROS topics and a preprocessing (unit, data type conversion and ROI masking) is performed before passing them to the dexnet 4.0 GQCNN package. The dexnet package would return a list of grasp pose candidates with Q value implying the grasp quality (0.0 - 1.0, higher is better).  
+
+* Note that the pose from dexnet is relative to the camera optical frame instead of robot base frame. Therefore, a transformation from camera frame to robot base frame is required. Since the hand eye calibration result is available, the transform can be easily done by making use of the TF listener transformPose function provided by ROS. 
+
+* Then the transformed candidate with best grasp quality would be chosen and is added with a Z-axis offset (e.g. 15cm upwards, relative to robot torso frame). Then Moveit node would plan a valid joint trajectory and execute it. 
+
+### Ready pose node 
+* This node makes use of moveit planning group interface and command the robot to a specific ready pose represented by a joints position. 
+
+### Pick and Place node
+* This node is responsible for execution a pre-defined Cartesian space motion moving alone the x/y/z axis to perform the actual pick and place operation.  Here is the predefined relative motions.
+
+### Baxter Node 
+
+* This node provides an essential interface to make the baxter robot communicates with all other ROS nodes. More details on [Baxter Research Robot SDK](https://sdk.rethinkrobotics.com/wiki/Release_-_v1.2.0_Release_Notes). It is a robot specific interface providing the joint states and impementating trajectory end point execution and control. 
+
+### Moveit Node
+* This node offers move_group who talks to the controllers on the robot using the FollowJointTrajectoryAction interface. This is a ROS action interface. A server on the robot needs to service this action - this server is not provided by move_group itself. move_group will only instantiate a client to talk to this controller action server on your robot. 
+
+
+## Video (Click to Play on YouTube)
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/lQT5TIfDdQk/0.jpg)](http://www.youtube.com/watch?v=lQT5TIfDdQk "")
+Baxter + Dexnet Pick and Place Simulation
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/mLKiyop-584/0.jpg)](http://www.youtube.com/watch?v=mLKiyop-584 "")
+Baxter + Dexnet in Real Environment
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/tmeghNP4NXc/0.jpg)](http://www.youtube.com/watch?v=tmeghNP4NXc "")
+Hand Eye Calibration Result Verification using PointCloud and RobotModel
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/N5aFVHVMoMs/0.jpg)](http://www.youtube.com/watch?v=N5aFVHVMoMs "")
+ROI (Region of Interests) Selector for GQCNN (Dexnet)
 
 ## FAQ
 
