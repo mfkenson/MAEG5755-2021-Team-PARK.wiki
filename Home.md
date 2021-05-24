@@ -1,7 +1,6 @@
-[TODO] for final submission
-
 ## Summary
-This repository holds the code and wiki of MAEG5755 course project in CUHK (Team P.A.R.K)
+This repository holds the code and wiki of MAEG5755 (Robotics) course project in CUHK (Team P.A.R.K).
+Team members are Pretty, Alice, Rui and Kenson. We are asked to implement a bin picking task using rethink robotics' Baxter and Dexnet grasp pose detectpr.
 
 ## Quickstart
 * [Installing ROS and dependencies](https://github.com/mfkenson/MAEG5755-2021-Team-PARK/wiki/Development-Environment)
