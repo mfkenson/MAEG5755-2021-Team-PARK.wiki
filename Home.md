@@ -1,13 +1,20 @@
 [TODO] for final submission
 
 ## Summary
+This repository holds the code and wiki of MAEG5755 course project in CUHK (Team P.A.R.K)
+
 ## Quickstart
+* [Installing ROS and dependencies](https://github.com/mfkenson/MAEG5755-2021-Team-PARK/wiki/Development-Environment)
+* [Installing Dexnet](https://github.com/mfkenson/MAEG5755-2021-Team-PARK/wiki/Development-Environment-(Dexnet))
+* [Running the simulation](https://github.com/mfkenson/MAEG5755-2021-Team-PARK#gazebo-simulation)
 ## Overview
+All packages follow ROS conventions.
+A collection of packages to run the baxter with realsense depth camera using moveit interface and adopt dexnet4.0 as grasp pose detector.
 ## Structure
+![system-flow](https://user-images.githubusercontent.com/1910865/119364185-3a7f0b00-bce1-11eb-9505-e1f3b68f039e.png)
+
 ## Video
-
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/lQT5TIfDdQk/0.jpg)](http://www.youtube.com/watch?v=lQT5TIfDdQk "Baxter + Dexnet Pick and Place Simulation")
-
 https://www.youtube.com/watch?v=lQT5TIfDdQk
 
 ## FAQ
