@@ -23,9 +23,29 @@ or use the one in this repo.
 ChArUco can also be used as the target object in either configuration.
 https://docs.opencv.org/master/da/d13/tutorial_aruco_calibration.html
 
+### Example roslaunch file generated from the plugin
+```
+<launch>
+  <!-- The rpy in the comment uses the extrinsic XYZ convention, which is the same as is used in a URDF. See
+       http://wiki.ros.org/geometry2/RotationMethods and https://en.wikipedia.org/wiki/Euler_angles for more info. -->
+  <!-- xyz="0.00468524 -0.0155631 0.00681717" rpy="0.128149 1.61547 1.43858" -->
+  <!-- From the plugin. Failed..so I manually rewrote this using static_transform_publisher from tf
+  <node pkg="tf2_ros" type="static_transform_publisher" name="camera_link_broadcaster"
+      args="0.00468524 -0.0155631 0.00681717   0.50848 0.513413 0.489235 0.488369 right_gripper d435_color_optical_frame" />
+  
+
+  -->
+  <node pkg="tf" type="static_transform_publisher" name="right_gripper_to_d435_color_optical" args="
+  0.00468524 -0.0155631 0.00681717 0.50848 0.513413 0.489235 0.488369 right_gripper d435_color_optical_frame 10"/>
+
+</launch>
+
+```
+Notice I manually rewrote this using static_transform_publisher from tf. The tf2_ros pkg did not work.
 
 ### From camera extrinsic / rotation matrix to Quaternion
-
+Sometimes the camera extrinsic is given my other source rather than the moveit handeye plugin.
+We can derived the translation vector and quaternion from camera extrinsic to make our own roslaunch file to publish the static transform.
 
 ![](http://lavalle.pl/vr/img241.gif)
 
