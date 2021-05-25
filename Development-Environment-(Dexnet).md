@@ -13,12 +13,6 @@ sudo apt-get update
 sudo apt-get install python3.6-dev
 ```
 
-Install pip for pyton3.6
-```
-curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
-sudo python3.6 get-pip.py
-```
-
 Usage of that pip
 ```
 python3.6 -m pip install numpy
