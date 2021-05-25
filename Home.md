@@ -39,14 +39,17 @@ A collection of packages to run the baxter with realsense depth camera using mov
 
 
 ## Video (Click to Play on YouTube)
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/lQT5TIfDdQk/0.jpg)](http://www.youtube.com/watch?v=lQT5TIfDdQk "")
+Summary
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/clawx7GzYJo/0.jpg)](http://www.youtube.com/watch?v=clawx7GzYJo"")
 Baxter + Dexnet Pick and Place Simulation
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/mLKiyop-584/0.jpg)](http://www.youtube.com/watch?v=mLKiyop-584 "")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/lQT5TIfDdQk/0.jpg)](http://www.youtube.com/watch?v=lQT5TIfDdQk "")
 Baxter + Dexnet in Real Environment
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/tmeghNP4NXc/0.jpg)](http://www.youtube.com/watch?v=tmeghNP4NXc "")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/mLKiyop-584/0.jpg)](http://www.youtube.com/watch?v=mLKiyop-584 "")
 Hand Eye Calibration Result Verification using PointCloud and RobotModel
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/N5aFVHVMoMs/0.jpg)](http://www.youtube.com/watch?v=N5aFVHVMoMs "")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/tmeghNP4NXc/0.jpg)](http://www.youtube.com/watch?v=tmeghNP4NXc "")
 ROI (Region of Interests) Selector for GQCNN (Dexnet)
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/N5aFVHVMoMs/0.jpg)](http://www.youtube.com/watch?v=N5aFVHVMoMs "")
+
 
 ## FAQ
 
